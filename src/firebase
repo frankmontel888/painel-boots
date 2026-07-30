@@ -1,0 +1,17 @@
+import { initializeApp } from "firebase/app";
+import { getFirestore } from "firebase/firestore";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCmB8XstMBI4UsondWkW4B6YmsUddposck",
+  authDomain: "://firebaseapp.com",
+  projectId: "wow-boost-c2881",
+  storageBucket: "://appspot.com",
+  messagingSenderId: "763781239076",
+  appId: "1:763781239076:web:86cbac401c91dbe68fe3b1"
+};
+
+// Inicializa o Firebase
+const app = initializeApp(firebaseConfig);
+
+// Inicializa o Banco de Dados (Firestore) e exporta para usar no projeto
+export const db = getFirestore(app);
