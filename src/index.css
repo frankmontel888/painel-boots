@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-boost-50: #f5f3ff;
+  --color-boost-100: #ede9fe;
+  --color-boost-200: #ddd6fe;
+  --color-boost-300: #c4b5fd;
+  --color-boost-400: #a78bfa;
+  --color-boost-500: #8b5cf6;
+  --color-boost-600: #7c3aed;
+  --color-boost-700: #6d28d9;
+  --color-boost-800: #5b21b6;
+  --color-boost-900: #4c1d95;
+
+  --color-surface: #0f0f1a;
+  --color-panel: #1a1a2e;
+  --color-border: #2a2a3e;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--color-surface);
+  color: #e2e8f0;
+  background-image:
+    radial-gradient(ellipse 100% 50% at 50% -10%, rgba(180, 120, 30, 0.06), transparent),
+    radial-gradient(ellipse 60% 40% at 80% 15%, rgba(100, 50, 180, 0.05), transparent),
+    radial-gradient(ellipse 40% 30% at 20% 85%, rgba(220, 150, 30, 0.04), transparent),
+    radial-gradient(ellipse 50% 35% at 50% 50%, rgba(60, 30, 120, 0.03), transparent),
+    repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(255, 200, 50, 0.01) 40px, rgba(255, 200, 50, 0.01) 41px),
+    repeating-linear-gradient(-45deg, transparent, transparent 40px, rgba(255, 200, 50, 0.01) 40px, rgba(255, 200, 50, 0.01) 41px);
+  background-attachment: fixed;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1a1a2e; }
+::-webkit-scrollbar-thumb { background: #4c1d95; border-radius: 3px; }
