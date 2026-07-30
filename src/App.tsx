@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import HomePage from './pages/HomePage';
-import AdminPage from './pages/AdminPage';
-import BoosterPage from './pages/BoosterPage';
+import { AdminPage } from './pages/AdminPage';
+import { BoosterPage } from './pages/BoosterPage';
 import CalculatorPage from './pages/CalculatorPage';
 import LevelingCalculatorPage from './pages/LevelingCalculatorPage';
 import LoginPage from './pages/LoginPage';
